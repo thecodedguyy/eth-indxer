@@ -1,0 +1,4 @@
+-- AlterTable
+ALTER TABLE "public"."binanceUsers" ADD COLUMN     "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ALTER COLUMN "depositAddress" DROP NOT NULL,
+ALTER COLUMN "privateKey" DROP NOT NULL;
