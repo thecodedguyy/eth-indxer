@@ -6,7 +6,6 @@
 
 generator client {
   provider = "prisma-client-js"
-  output   = "../src/generated/prisma"
 }
 
 datasource db {
@@ -16,10 +15,10 @@ datasource db {
 
 model binanceUsers {
   id             Int      @id @default(autoincrement())
-  username       String   @unique
+  username       String   
   password       String
-  depositAddress String?  @unique
-  privateKey     String?  @unique
+  depositAddress String?  
+  privateKey     String?  
   balance        Float    @default(0)
   createdAt      DateTime @default(now())
 }
